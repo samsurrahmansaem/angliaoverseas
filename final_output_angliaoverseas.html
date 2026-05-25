@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Anglia Overseas Consultancy | Global Education Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --dark-blue: #0A1931;       /* Super deep premium dark blue */
+            --royal-blue: #15305B;      /* Executive royal blue */
+            --electric-blue: #0066FF;   /* High-end modern blue accent */
+            --sky-blue: #E6F0FF;        /* Soft tinted background */
+            --pure-white: #FFFFFF;      /* Crisp white body */
+            --text-dark: #1E293B;       /* Smooth slate black */
+            --text-light: #64748B;      /* Professional slate gray */
+            --border-color: #E2E8F0;    /* Premium soft borders */
+            --card-shadow: 0 10px 30px rgba(10, 25, 49, 0.05);
+            --hover-shadow: 0 20px 40px rgba(0, 102, 255, 0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: var(--text-dark);
+            background-color: var(--pure-white);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Top Notification Bar */
+        .top-bar {
+            background-color: var(--dark-blue);
+            color: var(--pure-white);
+            text-align: center;
+            padding: 8px 20px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Gorgeous Executive Navbar */
+        header {
+            background-color: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(12px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-color);
+            box-shadow: 0 4px 30px rgba(10, 25, 49, 0.03);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            max-width: 1440px;
+            margin: 0 auto;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            background: linear-gradient(135deg, var(--electric-blue), var(--dark-blue));
+            color: var(--pure-white);
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-weight: 800;
+            box-shadow: 0 6px 15px rgba(0, 102, 255, 0.25);
+        }
+
+        .logo-text h1 {
+            color: var(--dark-blue);
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+
+        .logo-text span {
+            color: var(--electric-blue);
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .nav-links li a {
+            text-decoration: none;
+            color: var(--royal-blue);
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: var(--electric-blue);
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, var(--royal-blue), var(--dark-blue));
+            color: var(--pure-white) !important;
+            padding: 12px 26px;
+            border-radius: 8px;
+            font-weight: 700 !important;
+            box-shadow: 0 4px 15px rgba(10, 25, 49, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 102, 255, 0.2);
+            background: var(--electric-blue);
+        }
+
+        /* Cinematic Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(10, 25, 49, 0.97) 35%, rgba(21, 48, 91, 0.85)), url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1920') no-repeat center center/cover;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding: 120px 8% 80px 8%;
+            color: var(--pure-white);
+            margin-top: 35px;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero-tag {
+            background: rgba(0, 102, 255, 0.15);
+            border: 1px solid var(--electric-blue);
+            color: #80B3FF;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .hero h2 {
+            font-size: 56px;
+            line-height: 1.15;
+            margin-bottom: 25px;
+            font-weight: 800;
+            letter-spacing: -1.5px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            color: #CBD5E1;
+            margin-bottom: 40px;
+            max-width: 680px;
+            font-weight: 400;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn-gorgeous {
+            background: linear-gradient(135deg, #0066FF, #0052CC);
+            color: var(--pure-white);
+            padding: 16px 36px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(0, 102, 255, 0.3);
+        }
+
+        .btn-gorgeous:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0, 102, 255, 0.45);
+        }
+
+        /* Section Global Settings */
+        section {
+            padding: 100px 8%;
+            max-width: 1440px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+        }
+
+        .section-header span {
+            color: var(--electric-blue);
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 2.5px;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .section-header h2 {
+            color: var(--dark-blue);
+            font-size: 38px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        /* Tabs Architecture */
+        .tabs-container {
+            background: var(--pure-white);
+            border-radius: 16px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+            margin-top: 40px;
+        }
+
+        .tabs-header {
+            display: flex;
+            background-color: #F8FAFC;
+            border-bottom: 1px solid var(--border-color);
+            overflow-x: auto;
+        }
+
+        .tabs-header::-webkit-scrollbar {
+            display: none;
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 22px 25px;
+            background: none;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--royal-blue);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            white-space: nowrap;
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab-btn.active {
+            color: var(--electric-blue);
+            border-bottom-color: var(--electric-blue);
+            background-color: var(--pure-white);
+        }
+
+        .tabs-content {
+            padding: 40px;
+        }
+
+        .tab-panel {
+            display: none;
+        }
+
+        .tab-panel.active {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .country-intro-card {
+            background: linear-gradient(135deg, var(--sky-blue), var(--pure-white));
+            padding: 25px 30px;
+            border-radius: 12px;
+            margin-bottom: 35px;
+            border-left: 5px solid var(--electric-blue);
+        }
+
+        .uni-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .uni-card {
+            background: var(--pure-white);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .uni-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--hover-shadow);
+            border-color: var(--electric-blue);
+        }
+
+        .uni-badge {
+            background-color: var(--sky-blue);
+            color: var(--electric-blue);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .uni-card h4 {
+            color: var(--dark-blue);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .uni-card p {
+            color: var(--text-light);
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .uni-apply-btn {
+            background-color: var(--dark-blue);
+            color: var(--pure-white);
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .uni-apply-btn:hover {
+            background-color: var(--electric-blue);
+        }
+
+        /* Profile Callout Section */
+        .bg-light { background-color: #F8FAFC; max-width: 100% !important; }
+        .light-inner { max-width: 1440px; margin: 0 auto; padding: 0 8%; }
+
+        .about-flex {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-img-frame {
+            position: relative;
+            text-align: center;
+        }
+
+        .about-img-frame img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 16px;
+            box-shadow: 0 25px 50px rgba(10,25,49,0.1);
+            border: 5px solid #fff;
+        }
+
+        .about-content p {
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        .md-quote {
+            background-color: var(--pure-white);
+            padding: 30px;
+            border-left: 5px solid var(--electric-blue);
+            border-radius: 0 16px 16px 0;
+            margin-top: 35px;
+            box-shadow: var(--card-shadow);
+        }
+
+        /* Form Layout */
+        .form-card-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--pure-white);
+            padding: 50px;
+            border-radius: 16px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid var(--border-color);
+        }
+
+        .form-grid-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .form-item { display: flex; flex-direction: column; gap: 8px; }
+        .form-item-full { grid-column: span 2; }
+
+        .form-item input, .form-item select {
+            padding: 15px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            background-color: var(--sky-blue);
+            font-size: 15px;
+        }
+
+        .main-submit-btn {
+            background: linear-gradient(135deg, var(--royal-blue), var(--dark-blue));
+            color: var(--pure-white);
+            border: none;
+            padding: 18px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s;
+        }
+
+        .main-submit-btn:hover { background: var(--electric-blue); }
+
+        /* FIXED STICKY CONTROLS */
+        .sticky-controls {
+            position: fixed;
+            bottom: 35px;
+            right: 35px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 2000;
+        }
+
+        .control-bubble {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            color: var(--pure-white);
+            text-decoration: none;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transition: all 0.3s ease;
+        }
+
+        .bubble-whatsapp { background-color: #25D366; }
+        .bubble-bot { background: linear-gradient(135deg, var(--electric-blue), var(--dark-blue)); }
+
+        /* Chatbot Interface Custom Responsive Optimization */
+        .bot-window {
+            position: fixed;
+            bottom: 110px;
+            right: 35px;
+            width: 400px;
+            height: 560px;
+            background-color: var(--pure-white);
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(10, 25, 49, 0.15);
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            z-index: 2000;
+            transform: translateY(40px) scale(0.9);
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .bot-window.active {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .bot-header {
+            background: linear-gradient(135deg, var(--dark-blue), var(--royal-blue));
+            color: var(--pure-white);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .bot-avatar {
+            width: 38px;
+            height: 38px;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .bot-title-info h5 { font-size: 15px; font-weight: 700; margin: 0; }
+        .bot-title-info span { font-size: 11px; opacity: 0.7; display: block; }
+
+        .bot-close { margin-left: auto; background: none; border: none; color: var(--pure-white); cursor: pointer; font-size: 18px; }
+
+        .bot-body {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            background-color: #F8FAFC;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .msg-bubble { max-width: 85%; padding: 12px 16px; border-radius: 12px; font-size: 14px; font-weight: 500; line-height: 1.5; }
+        .msg-bot { background-color: var(--pure-white); color: var(--text-dark); align-self: flex-start; box-shadow: 0 4px 10px rgba(0,0,0,0.02); border-bottom-left-radius: 2px;}
+        .msg-user { background-color: var(--electric-blue); color: var(--pure-white); align-self: flex-end; border-bottom-right-radius: 2px;}
+
+        .bot-options-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 5px;
+            width: 100%;
+        }
+        
+        .opt-btn {
+            background-color: var(--pure-white);
+            border: 1px solid var(--border-color);
+            padding: 11px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--royal-blue);
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+            width: 100%;
+        }
+
+        .opt-btn:hover { background-color: var(--sky-blue); color: var(--electric-blue); border-color: var(--electric-blue); }
+
+        .bot-footer { padding: 15px; background-color: var(--pure-white); border-top: 1px solid var(--border-color); display: flex; gap: 10px; }
+        .bot-input { flex: 1; padding: 10px 14px; border: 1px solid var(--border-color); border-radius: 6px; outline: none; font-size: 14px; }
+        .bot-input:disabled { background-color: #F1F5F9; cursor: not-allowed; }
+        .bot-send { background-color: var(--dark-blue); color: var(--pure-white); border: none; width: 40px; height: 40px; border-radius: 6px; cursor: pointer; display: flex; align-items: center; justify-content: center;}
+
+        footer { background-color: var(--dark-blue); color: rgba(255,255,255,0.65); padding: 60px 8% 40px 8%; text-align: center; }
+
+        @media (max-width: 1024px) {
+            .about-flex { grid-template-columns: 1fr; }
+            .hero h2 { font-size: 38px; }
+        }
+        @media (max-width: 768px) {
+            .bot-window { width: 330px; right: 20px; }
+            .sticky-controls { right: 20px; bottom: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <i class="fa-solid fa-graduation-cap"></i> Global Admission Window 2026 is Open. Register Your Assessment Profile Today!
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo-container">
+                <div class="logo-icon">A</div>
+                <div class="logo-text"><h1>Anglia<span>Overseas</span></h1></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations Hub</a></li>
+                <li><a href="#about">About Mahmudur Rob Bhuiyan</a></li>
+                <li><a href="#apply" class="nav-cta">Apply Directly</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tag"><i class="fa-solid fa-shield-halved"></i> Certified Global Education Wings</span>
+            <h2>Apply to Elite Universities Across 6 Global Destinations</h2>
+            <p>PT Anglia Overseas Consultancy opens secure channels to top-ranking universities globally under elite corporate oversight.</p>
+            <div class="hero-btns">
+                <a href="#destinations" class="btn-gorgeous">Browse Universities by Country</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations">
+        <div class="section-header">
+            <span>Global Academic Matrix</span>
+            <h2>Explore Countries & Partner Universities</h2>
+        </div>
+
+        <div class="tabs-container">
+            <div class="tabs-header">
+                <button class="tab-btn active" onclick="switchCountryTab(event, 'malaysia')"><i class="fa-solid fa-city"></i> Malaysia</button>
+                <button class="tab-btn" onclick="switchCountryTab(event, 'uk')"><i class="fa-solid fa-landmark"></i> UK</button>
+                <button class="tab-btn" onclick="switchCountryTab(event, 'hungary')"><i class="fa-solid fa-castle"></i> Hungary</button>
+                <button class="tab-btn" onclick="switchCountryTab(event, 'finland')"><i class="fa-solid fa-snowflake"></i> Finland</button>
+                <button class="tab-btn" onclick="switchCountryTab(event, 'japan')"><i class="fa-solid fa-torii-gate"></i> Japan</button>
+            </div>
+
+            <div class="tabs-content">
+                <div id="malaysia" class="tab-panel active">
+                    <div class="country-intro-card">
+                        <p><strong>Malaysia Education Core:</strong> 11 leading world-class educational institutions to take your career to international heights.</p>
+                    </div>
+                    <div class="uni-grid">
+                        <div class="uni-card"><h4>Universiti Tun Abdul Razak (UniRazak)</h4><p>Famous elite business school delivering targeted management credentials.</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                        <div class="uni-card"><h4>Asia Pacific University (APU)</h4><p>Premier destination for Artificial Intelligence, Cybersecurity, and Computing.</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                        <div class="uni-card"><h4>MAHSA University</h4><p>Top-tier healthcare campus providing immaculate clinical infrastructure.</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                        <div class="uni-card"><h4>Universiti Malaya (UM)</h4><p>Malaysia's number one and global top-100 premier public university.</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                        <div class="uni-card"><h4>Universiti Putra Malaysia (UPM)</h4><p>A renowned research university famous for creating leaders in agriculture, science, and the global engineering sector.</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                        <div class="uni-card"><h4>Universiti Kebangsaan Malaysia (UKM)</h4><p>Committed to developing students as global leaders through a high-quality education system.</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                        <div class="uni-card"><h4>Universiti Sains Malaysia (USM)</h4><p>One of Malaysia's leading public universities in science, technology, and innovative research.</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                        <div class="uni-card"><h4>Universiti Teknologi Malaysia (UTM)</h4><p>Malaysia's most prestigious hub for Engineering and Information Technology (IT).</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                        <div class="uni-card"><h4>Taylor's University</h4><p>Ranked as Malaysia's number one private university for consecutive years, famous for Business and Hospitality.</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                        <div class="uni-card"><h4>UCSI University</h4><p>Due to excellent industrial links, the demand for these graduates is skyrocketing in the global job market.</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                        <div class="uni-card"><h4>Sunway University</h4><p>Joint degree programs with world-renowned universities and an excellent campus life.</p><a href="#apply" class="uni-apply-btn">Apply Now</a></div>
+                    </div>
+                </div>
+
+                <div id="uk" class="tab-panel">
+                    <div class="uni-grid">
+                        <div class="uni-card"><h4>University of Birmingham</h4><p>World top 100 institution with global pedigree.</p><a href="#apply" class="uni-apply-btn">Apply</a></div>
+                        <div class="uni-card"><h4>Coventry University</h4><p>High student satisfaction and modern facilities.</p><a href="#apply" class="uni-apply-btn">Apply</a></div>
+                    </div>
+                </div>
+                <div id="hungary" class="tab-panel">
+                    <div class="uni-grid">
+                        <div class="uni-card"><h4>University of Debrecen</h4><p>Top choice for international medicine and pharmacy.</p><a href="#apply" class="uni-apply-btn">Apply</a></div>
+                    </div>
+                </div>
+                <div id="finland" class="tab-panel">
+                    <div class="uni-grid">
+                        <div class="uni-card"><h4>University of Helsinki</h4><p>World-class research university in Finland.</p><a href="#apply" class="uni-apply-btn">Apply</a></div>
+                    </div>
+                </div>
+                <div id="japan" class="tab-panel">
+                    <div class="uni-grid">
+                        <div class="uni-card"><h4>Waseda University</h4><p>Prestigious Tokyo institution with high-ranking programs.</p><a href="#apply" class="uni-apply-btn">Apply</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light" id="about">
+        <div class="light-inner">
+            <div class="about-flex">
+                <div class="about-img-frame">
+                    <img src="data:image/jpeg;base64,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" alt="Mahmudur Rob Bhuiyan with the Honorable Prime Minister of the UK">
+                    <p style="margin-top: 10px; font-size: 12px; font-weight: bold; color: var(--electric-blue);">📸 Historic moment of respected Mahmudur Rob Bhuiyan with the Honorable Prime Minister of the UK</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="section-header" style="text-align: left; margin-bottom: 25px;">
+                        <span>Our Inspiration & Glory</span>
+                        <h3>Our Leadership & Inspiration on the Global Stage</h3>
+                    </div>
+                    <p>One of the main driving forces and mentors of our journey is the respected <strong>Mahmudur Rob Bhuiyan (Rob Bhai)</strong>. His extraordinary leadership, far-reaching vision, and global network inspire us continuously in the international arena.</p>
+                    <div class="md-quote">
+                        <p>"Amader website theke student ra prottekta desher top universities-e nirlepe apply korte parbe. Clear information ebong target documentation-i amader success er chabikathi."</p>
+                        <strong style="color: var(--dark-blue); font-size: 15px;">Mahmudur Rob Bhuiyan</strong> — <span>Chief Consultant & Managing Director</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="apply" id="apply">
+        <div class="form-card-wrapper">
+            <div class="section-header"><h2>Global Registration Form</h2></div>
+            <form action="#" method="POST" onsubmit="alert('Profile Saved!'); return false;">
+                <div class="form-grid-layout">
+                    <div class="form-item"><label>First Name</label><input type="text" placeholder="First Name" required></div>
+                    <div class="form-item"><label>Last Name</label><input type="text" placeholder="Last Name" required></div>
+                    <div class="form-item form-item-full"><label>WhatsApp Number</label><input type="tel" placeholder="WhatsApp Number" required></div>
+                </div>
+                <button type="submit" class="main-submit-btn">Transmit Profile to Evaluation Desk</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="sticky-controls">
+        <a href="https://api.whatsapp.com/send?phone=601127816383&text=Hello%20Mahmudur%20Rob%20brother!%20I%20am%20visiting%20the%20Anglia%20Overseas%20portal%20and%20want%20to%20apply." 
+           class="control-bubble bubble-whatsapp" target="_blank" title="Connect via Official WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <div class="control-bubble bubble-bot" onclick="toggleChatbotWindow()" title="Launch Automated Admission Bot">
+            <i class="fa-solid fa-robot"></i>
+        </div>
+    </div>
+
+    <div class="bot-window" id="anglia_bot_window">
+        <div class="bot-header">
+            <div class="bot-avatar"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="bot-title-info"><h5>Anglia Admission Bot</h5><span>Online | Intelligent Assistant</span></div>
+            <button class="bot-close" onclick="toggleChatbotWindow()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="bot-body" id="bot_message_stream">
+            <div class="msg-bubble msg-bot">Hello! Welcome to PT Anglia Overseas Consultancy. 🎓 Which country are you planning to choose for higher studies?</div>
+            <div class="bot-options-wrapper" id="bot_dynamic_options">
+                <button class="opt-btn" onclick="selectCountryFlow('Malaysia')">Study in Malaysia 🇲🇾</button>
+                <button class="opt-btn" onclick="selectCountryFlow('UK')">Study in UK 🇬🇧</button>
+                <button class="opt-btn" onclick="selectCountryFlow('Hungary')">Study in Hungary 🇭🇺</button>
+                <button class="opt-btn" onclick="selectCountryFlow('Finland')">Study in Finland 🇫🇮</button>
+                <button class="opt-btn" onclick="selectCountryFlow('Japan')">Study in Japan 🇯🇵</button>
+            </div>
+        </div>
+        <div class="bot-footer">
+            <input type="text" class="bot-input" id="bot_raw_input" placeholder="Type a message...">
+            <button class="bot-send" onclick="handleCustomBotMessage()"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 PT Anglia Overseas Consultancy | Supervised under Chief Consultant Mahmudur Rob Bhuiyan.</p>
+    </footer>
+
+    <script>
+        let currentStep = 'country_selection'; 
+        let userData = { country: '', university: '', name: '', phone: '' };
+        const WHATSAPP_NUMBER = "601127816383"; 
+
+        // Centralized University Matrix Database inside the bot
+        const universityDatabase = {
+            'Malaysia': [
+                "Universiti Malaya (UM)",
+                "Asia Pacific University (APU)",
+                "Universiti Tun Abdul Razak (UniRazak)",
+                "MAHSA University",
+                "Universiti Putra Malaysia (UPM)",
+                "Universiti Kebangsaan Malaysia (UKM)",
+                "Universiti Sains Malaysia (USM)",
+                "Universiti Teknologi Malaysia (UTM)",
+                "Taylor's University",
+                "UCSI University",
+                "Sunway University"
+            ],
+            'UK': [
+                "University of Birmingham",
+                "Coventry University",
+                "University of Plymouth",
+                "University of Greenwich"
+            ],
+            'Hungary': [
+                "University of Debrecen",
+                "Budapest Metropolitan University"
+            ],
+            'Finland': [
+                "University of Helsinki"
+            ],
+            'Japan': [
+                "Waseda University (Tokyo)"
+            ]
+        };
+
+        function switchCountryTab(evt, countryId) {
+            const panels = document.getElementsByClassName('tab-panel');
+            for (let i = 0; i < panels.length; i++) panels[i].className = panels[i].className.replace(' active', '');
+            const buttons = document.getElementsByClassName('tab-btn');
+            for (let i = 0; i < buttons.length; i++) buttons[i].className = buttons[i].className.replace(' active', '');
+            document.getElementById(countryId).className += ' active';
+            evt.currentTarget.className += ' active';
+        }
+
+        function toggleChatbotWindow() { document.getElementById('anglia_bot_window').classList.toggle('active'); }
+        function scrollBotStream() { const s = document.getElementById('bot_message_stream'); s.scrollTop = s.scrollHeight; }
+        
+        function appendBubble(text, sender) {
+            const stream = document.getElementById('bot_message_stream');
+            const bubble = document.createElement('div');
+            bubble.className = `msg-bubble msg-${sender}`;
+            bubble.innerText = text;
+            stream.appendChild(bubble);
+            scrollBotStream();
+        }
+
+        // STEP 1: Country selected -> Trigger University Suggestions
+        function selectCountryFlow(selectedCountry) {
+            document.getElementById('bot_dynamic_options').innerHTML = ''; // Clear country options
+            userData.country = selectedCountry;
+            appendBubble(`I want to study in ${selectedCountry}`, 'user');
+
+            setTimeout(() => {
+                appendBubble(`Excellent selection! We have top premium partnerships in ${selectedCountry}. Please select your preferred university from the list below:`, 'bot');
+                
+                // Dynamically fetch and display university suggestions as buttons
+                const optionsContainer = document.getElementById('bot_dynamic_options');
+                const uniList = universityDatabase[selectedCountry] || [];
+                
+                uniList.forEach(uniName => {
+                    const btn = document.createElement('button');
+                    btn.className = 'opt-btn';
+                    btn.innerText = `🎓 ${uniName}`;
+                    btn.onclick = function() { selectUniversityFlow(uniName); };
+                    optionsContainer.appendChild(btn);
+                });
+                
+                currentStep = 'university_selection';
+                scrollBotStream();
+            }, 500);
+        }
+
+        // STEP 2: University selected -> Ask for Name
+        function selectUniversityFlow(selectedUni) {
+            document.getElementById('bot_dynamic_options').innerHTML = ''; // Clear university options
+            userData.university = selectedUni;
+            appendBubble(`I am interested in ${selectedUni}`, 'user');
+
+            setTimeout(() => {
+                appendBubble(`Awesome choice! ${selectedUni} offers world-class career pathways. To evaluate your assessment immediately, please tell me your Full Name:`, 'bot');
+                currentStep = 'get_name';
+                document.getElementById('bot_raw_input').placeholder = "Enter your full name here...";
+            }, 600);
+        }
+
+        // STEP 3 & 4: Text input submission management (Name & Phone)
+        function handleCustomBotMessage() {
+            const inputField = document.getElementById('bot_raw_input');
+            const userText = inputField.value.trim();
+            if(!userText) return;
+            inputField.value = '';
+
+            if (currentStep === 'get_name') {
+                userData.name = userText;
+                appendBubble(userText, 'user');
+                setTimeout(() => {
+                    appendBubble(`Thank you, ${userData.name}! Finally, please provide your active WhatsApp Number (with country code) so our desk can sync your file:`, 'bot');
+                    currentStep = 'get_phone';
+                    document.getElementById('bot_raw_input').placeholder = "Ex: +88017XXXXXXXX";
+                }, 500);
+            } 
+            else if (currentStep === 'get_phone') {
+                userData.phone = userText;
+                appendBubble(userText, 'user');
+                setTimeout(() => {
+                    appendBubble("Fantastic! Your premium profiling data has been compiled flawlessly under corporate supervision. 📊", 'bot');
+                    
+                    setTimeout(() => {
+                        appendBubble("Please click the button below to instantly transmit your specific university application routing thread to Mahmudur Rob Bhuiyan's personal WhatsApp desk!", 'bot');
+                        
+                        const stream = document.getElementById('bot_message_stream');
+                        const finalBtn = document.createElement('button');
+                        finalBtn.className = 'opt-btn';
+                        finalBtn.style.background = 'linear-gradient(135deg, #25D366, #128C7E)';
+                        finalBtn.style.color = '#fff';
+                        finalBtn.style.marginTop = '10px';
+                        finalBtn.style.textAlign = 'center';
+                        finalBtn.style.fontWeight = '700';
+                        
+                        // Clean formatted structural message template passing country and university
+                        let waMessage = `Hello Mahmudur Rob Bhuiyan Brother!\n\nI am *${userData.name}*.\nI just visited the Anglia Overseas portal and compiled my profile criteria. I want to apply for higher education options:\n\n📍 *Target Country:* ${userData.country}\n🏛️ *Target University:* ${userData.university}\n📞 *My WhatsApp:* ${userData.phone}\n\nPlease guide me through the processing loop!`;
+                        let finalWaUrl = `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(waMessage)}`;
+                        
+                        finalBtn.innerText = "🚀 Send File Details to Rob Bhai";
+                        finalBtn.onclick = function() { window.open(finalWaUrl, '_blank'); };
+                        stream.appendChild(finalBtn);
+                        scrollBotStream();
+                        
+                        currentStep = 'completed';
+                        inputField.placeholder = "Consultancy active on WhatsApp thread.";
+                        inputField.disabled = true;
+                    }, 600);
+                }, 500);
+            } else {
+                appendBubble(userText, 'user');
+            }
+        }
+
+        document.getElementById('bot_raw_input').addEventListener('keydown', function(e) { if(e.key === 'Enter') handleCustomBotMessage(); });
+    </script>
+</body>
+</html>
